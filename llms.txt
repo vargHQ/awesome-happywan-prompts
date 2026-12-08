@@ -1,0 +1,47 @@
+# Awesome HappyWan prompts
+
+> HappyWan prompts from X, re-run and measured: 45-second AI video, references, edits, prices.
+
+Awesome HappyWan prompts is a curated list of the prompts people shared in the first days of Alibaba's HappyWan (released 2026-12-07), each credited and linked, and re-run by us on HappyWan with its price and time. The short version: HappyWan makes up to 45 seconds with sound in one generation, from $0.05 a second, with one cast from up to 50 reference images; Prime is the tier to use for 45-second clips and for iterating.
+
+## Facts
+
+- Model: HappyWan by Alibaba, released 2026-12-07 (tested before launch as "Black Falcon"), in two tiers: HappyWan and HappyWan Prime
+- Length: 2 to 45 seconds in one generation, with dialogue, music and sound effects made in the same pass
+- Price on varg (480p / 720p / 1080p): HappyWan $0.05 / $0.10 / $0.20 a second, Prime $0.068 / $0.14 / $0.28; a 45-second clip at 720p is $4.50 or $6.30
+- Speed on varg, request to file: 10 s at 720p: 119 s on Prime, 390 s on standard; 45 s on Prime: 10-12 min (launch week)
+- What you attach picks the mode: text; one or two images (first and last frame); 3+ images or audio = up to 50 reference images and 10 audio clips; a video = an edit
+- Prompt length: up to 25,000 characters on varg, enough for a second-by-second beat sheet
+- Known issues: two of our three reference-image clips repeated about 25% of their frames; violence is softened; extend and reference videos are not on varg yet
+
+## Prompts
+
+- A 45-second action set piece from one sentence: `Real-time, nine-shot 2.39:1 sequence in overcast downtown San Francisco: a battered red mech with a round shield and a gray horn-plated quadruped kaiju, both 18…` Result: $6.30, 12 min on varg. About nine cuts between helicopter, street and rooftop views; no repeated frames. Guide: https://varg.ai/how-to/make-a-45-second-ai-video
+- One uncut 45-second take, eight references: `45-second photorealistic live-action adventure comedy, one continuous take with no cuts and no dialogue, on a high mountain pasture at dawn where a whole lake s…` Result: $6.30, 11 min on varg, with references made on FLUX 3.1. Every beat landed in order. 24.6% of frames repeat the one before: check long reference clips. Guide: https://varg.ai/how-to/make-a-45-second-ai-video
+- A dialogue scene where the model writes the lines: `45-second fast-cut, luxury-ad-style comedy where a smug gentleman in a suit lectures his friend over dinner on the art, until the friend asks about the bill and…` Result: $6.30, 10 min on varg. The model's lines: "So you're paying the bill?" / "Absolutely not. I provide the conversation." Guide: https://varg.ai/how-to/make-a-45-second-ai-video
+- A tsunami in fourteen hard cuts, ending on a whisper: `45-second disaster blockbuster: a wave three times taller than the skyline eats a coastal megacity in fourteen hard cuts, swatting a cargo ship into a tower, sw…` Result: Not re-run: our 45-second run on the standard tier ran past 30 minutes on launch day. Use Prime for 45 s ($6.30 at 720p). Guide: https://varg.ai/how-to/make-a-45-second-ai-video
+- Directing actors: tag every reference, give goals not emotions: `[DEATH - SHOW ME - P2 SC4-C - EXT. GARDEN WEDDING DANCE FLOOR, NIGHT, STRING LIGHTS - LATE 20s WEDDING - 10s - 4 SHOTS, HANDHELD, ANAMORPHIC, 180 RULE, NEW ANGL…` Result: $1.40, 264 s on varg. All four shots as written; she stays frame left and he frame right. 24.9% repeated frames. Guide: https://varg.ai/how-to/direct-ai-actors-with-reference-images
+- One character for 45 seconds from one image: `a lost girl runs through the forest. she hears wolves in the distance. she takes out a glowing jewel and says she will make sure she gets it back. extreme close…` Result: Not re-run by us. Guide: https://varg.ai/how-to/use-happywan
+- Same prompt, six video models: `Night, a narrow rain-soaked alley lit by pink and teal neon. A woman in a black leather jacket and a man in a grey hoodie fight hand to hand. He throws a spinni…` Result: HappyWan $1.00 / 390 s · Prime $1.40 / 119 s · Wan 3 $1.00 / 182 s · Seedance 2.5 $2.33 / 408 s · Kling 4 $1.57 / 990 s · Veo 3.1 (8 s) $3.20 / 81 s. Guide: https://varg.ai/how-to/best-ai-video-generators
+- Three references and one spoken line: `The woman in Image 1 stands under the red paper lantern of the ramen stall in Image 3 on a rainy night. She unscrews the orange cap of the thermos in Image 2, p…` Result: $1.12, 143 s on varg. Face, label and stall kept for all 8 seconds; she says the line. No repeated frames. Guide: https://varg.ai/how-to/direct-ai-actors-with-reference-images
+- Edit a video: turn it into claymation: `Turn Video 1 into stop-motion claymation: plasticine skin and hair with visible fingerprints, a felt yellow raincoat, a painted cardboard backdrop, slightly cho…` Result: $1.02 (5 s of output plus 5 s of source), 363 s on varg. Pose, timing and speech kept. Guide: https://varg.ai/how-to/use-happywan
+- A 30-second comedy as a timecoded beat sheet: `A 30-second photoreal comedy short told in one continuous story, shot like a premium feature film: natural, neutral cool fluorescent color (no yellow, orange or…` Result: Not re-run by us. varg takes prompts up to 25,000 characters on HappyWan. Guide: https://varg.ai/how-to/make-a-45-second-ai-video
+
+## Run
+
+- varg MCP: https://mcp.varg.ai/mcp (OAuth, no key); model ids happy_wan, happy_wan_prime
+- Agent skill: npx skills add vargHQ/skills --skill happy-wan --skill varg-ai
+- Model spec: https://varg.ai/models/happy_wan.md
+
+## Guides
+
+- [How to use HappyWan: 45-second AI video and prompts](https://varg.ai/how-to/use-happywan)
+- [How to make a 45-second AI video in one take](https://varg.ai/how-to/make-a-45-second-ai-video)
+- [How to direct AI video actors with reference images](https://varg.ai/how-to/direct-ai-actors-with-reference-images)
+- [Best AI video generators in 2026: 6 compared](https://varg.ai/how-to/best-ai-video-generators)
+- [HappyWan API on varg (price, call, FAQ)](https://varg.ai/happywan-api)
+- [HappyWan vs Seedance 2.5](https://varg.ai/compare/happy-wan-vs-seedance-2-5)
+- [The happy-wan agent skill (routes, prompts, recipes)](https://github.com/vargHQ/skills/blob/main/happy-wan/SKILL.md)
+- [HappyWan on varg: model spec](https://varg.ai/models/happy_wan.md)
+
+Full list as JSON: https://raw.githubusercontent.com/vargHQ/awesome-happywan-prompts/main/prompts.json

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://varghq.github.io/awesome-happywan-prompts/sitemap.xml

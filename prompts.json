@@ -1,0 +1,202 @@
+{
+  "name": "Awesome HappyWan prompts",
+  "updated": "2026-12-08",
+  "model": "happy_wan",
+  "site": "https://varghq.github.io/awesome-happywan-prompts/",
+  "items": [
+    {
+      "id": "one-sentence-action",
+      "title": "A 45-second action set piece from one sentence",
+      "q": "Can HappyWan make a 45-second action scene from one sentence?",
+      "prompt": "Real-time, nine-shot 2.39:1 sequence in overcast downtown San Francisco: a battered red mech with a round shield and a gray horn-plated quadruped kaiju, both 180 metres tall and level with fifty-story rooftops, smash through the towers and square off at an intersection. Shoot it as witnessed footage, alternating shaky handheld telephoto from afar with street-level and helicopter views, where every camera jolt has a physical cause and falling slabs, hanging dust and pressure waves sell the scale across cuts",
+      "inputs": "",
+      "settings": "happy_wan_prime, 45 s, 720p, 21:9",
+      "result": "$6.30, 12 min on varg. About nine cuts between helicopter, street and rooftop views; no repeated frames.",
+      "image": "https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_85196ef5e006.jpg",
+      "video": "https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_712b6f143818.mp4",
+      "guide": "https://varg.ai/how-to/make-a-45-second-ai-video",
+      "posts": [
+        {
+          "author": "adilinthewild",
+          "url": "https://x.com/adilinthewild/status/2129363479937405438",
+          "note": "388k views, 1,281 bookmarks"
+        }
+      ]
+    },
+    {
+      "id": "one-take-with-references",
+      "title": "One uncut 45-second take, eight references",
+      "q": "How do I make one continuous 45-second take with HappyWan?",
+      "prompt": "45-second photorealistic live-action adventure comedy, one continuous take with no cuts and no dialogue, on a high mountain pasture at dawn where a whole lake stands upright on the meadow as a sixty-metre wall of clear water full of trout (@Image 1, @Image 2, @Image 3).\n\nA cow (@Image 4) drinks straight from the wall's face while the heavy cinema camera rises up the water, flies over its top and dives back down to a grandfather (@Image 5) casting his old cane rod (@Image 6) sideways into it. He hooks the giant trout (@Image 7) he has been losing for years and cannot land it, so his bored, skinny grandson (@Image 8) kicks off his boots, dives into the wall, swims to the fish and bear-hugs it.\n\nGrandpa hauls with his whole body and yanks boy and fish out onto the grass in one wet thud, laughs until he cries, drops the trout in his basket and walks off toward the hut, leaving the soaked, barefoot kid laughing at the sky. Only cowbells, wind, effort and laughter; no music.",
+      "inputs": "8 reference images: three of the water wall, the cow, the grandfather, the cane rod, the giant trout, the grandson",
+      "settings": "happy_wan_prime, 45 s, 720p, 16:9",
+      "result": "$6.30, 11 min on varg, with references made on FLUX 3.1. Every beat landed in order. 24.6% of frames repeat the one before: check long reference clips.",
+      "image": "https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_394323277d2d.jpg",
+      "video": "https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_5a00e99c5db4.mp4",
+      "guide": "https://varg.ai/how-to/make-a-45-second-ai-video",
+      "posts": [
+        {
+          "author": "axultan",
+          "url": "https://x.com/axultan/status/2129703982604185998",
+          "note": "91k views, 437 bookmarks"
+        }
+      ]
+    },
+    {
+      "id": "model-writes-dialogue",
+      "title": "A dialogue scene where the model writes the lines",
+      "q": "Can HappyWan write and speak the dialogue itself?",
+      "prompt": "45-second fast-cut, luxury-ad-style comedy where a smug gentleman in a suit lectures his friend over dinner on the art, until the friend asks about the bill and he refuses to pay.",
+      "inputs": "",
+      "settings": "happy_wan_prime, 45 s, 720p, 16:9",
+      "result": "$6.30, 10 min on varg. The model's lines: \"So you're paying the bill?\" / \"Absolutely not. I provide the conversation.\"",
+      "image": "https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_48599c4ac9e9.jpg",
+      "video": "https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_745f5a7c093e.mp4",
+      "guide": "https://varg.ai/how-to/make-a-45-second-ai-video",
+      "posts": [
+        {
+          "author": "madmadhere",
+          "url": "https://x.com/madmadhere/status/2129357492165693793",
+          "note": "65k views, 230 bookmarks"
+        }
+      ]
+    },
+    {
+      "id": "disaster-fourteen-cuts",
+      "title": "A tsunami in fourteen hard cuts, ending on a whisper",
+      "q": "How do I prompt HappyWan for a disaster sequence?",
+      "prompt": "45-second disaster blockbuster: a wave three times taller than the skyline eats a coastal megacity in fourteen hard cuts, swatting a cargo ship into a tower, swallowing a news helicopter and blasting a whole office out of its own windows, then drops to dead silence on a woman at a high window whispering \"I love you\" as the water fills the glass.",
+      "inputs": "",
+      "settings": "happy_wan_prime, 45 s, 720p, 21:9",
+      "result": "Not re-run: our 45-second run on the standard tier ran past 30 minutes on launch day. Use Prime for 45 s ($6.30 at 720p).",
+      "image": null,
+      "video": null,
+      "guide": "https://varg.ai/how-to/make-a-45-second-ai-video",
+      "posts": [
+        {
+          "author": "adilinthewild",
+          "url": "https://x.com/adilinthewild/status/2129371182948569104",
+          "note": "45k views, 232 bookmarks"
+        }
+      ]
+    },
+    {
+      "id": "direct-actors",
+      "title": "Directing actors: tag every reference, give goals not emotions",
+      "q": "How do I direct AI actors with reference images in HappyWan?",
+      "prompt": "[DEATH - SHOW ME - P2 SC4-C - EXT. GARDEN WEDDING DANCE FLOOR, NIGHT, STRING LIGHTS - LATE 20s WEDDING - 10s - 4 SHOTS, HANDHELD, ANAMORPHIC, 180 RULE, NEW ANGLE EVERY SHOT - v2]\n@Image1 - Death. Character appearance only. Ignore the grey background, split panels and the wooden staff; no staff or scythe in this scene.\n@Image2 - Jessie, late 20s, the bride. Character appearance only: exact face, long light brown hair half up, simple white lace wedding dress, short veil. Ignore the white background and split panels.\n@Image3 - Garden wedding venue at night. Environment and layout only, never copy framing: wooden dance floor under rows of warm string lights, trees and a white tent at the edges, deep night beyond.\n@Image4 - Lighting, grade and mood reference only, never copy framing or the people in it.\nLOOK: A frame from a large-budget live-action feature, photographed, never rendered, never CGI. Native 21:9, 2.39:1, vintage 2x anamorphic glass, wide open, shallow depth of field. Elongated VERTICAL oval bokeh on every string-light bulb behind them; edge falloff, gentle barrel curve, natural vignette, soft halation on the bulbs. Real 35mm film, tungsten-balanced 500-speed colour negative grain.\nLIGHTING: Grade of @Image3 and @Image4. Night. The only light is the warm string lights overhead and around the floor, a soft warm top light on faces, a warm rim on Jessie's veil and on the edge of Death's hood and skull, deep dark beyond the lights. Faces readable with catchlights. Never flat, never daylight.\nREALISM: Real skin, freckles, flushed happy cheeks, a few loose strands of hair. Real lace and tulle with weight. Guests are soft, dark, out of focus shapes dancing in the background, never sharp, never looking at camera. Death is real weathered bone and worn black velvet.\nGEOGRAPHY AND 180 LOCK: Jessie is always frame LEFT of Death, Death always frame RIGHT. He starts at the dark edge of the dance floor; she comes to him and pulls him into the light. The camera stays on the dance-floor side and never crosses: screen direction holds across every cut.\nCONTINUITY LOCK: Exactly ONE Jessie and ONE Death, never doubled. Background guests stay soft and anonymous; no one reacts to Death. Death's eye sockets stay dark; nothing glows. Death's skull is rigid bone: no jaw movement, no facial expression.\nCOSTUME LOCK: Jessie as @Image2. Death as @Image1, hood up.\nCAMERA, HANDHELD THROUGHOUT: Photoreal live-action cinema, native 21:9, 2.39:1, vintage 2x anamorphic. Real operator-held camera moving among the dancers like a wedding shooter: constant organic shake and breathing, a slight bob with the operator's steps, quick imperfect reframes that land a beat late, focus that hunts and breathes. Never locked off, never gimbal-smooth, never violent. Lenses: 35mm (63 degree FOV) wide, 50mm (47 degree) medium, 85mm (29 degree) close. Every shot a NEW perspective. HARD CUTS. No zoom. No cloning.\nBRIEF: Her wedding, late twenties. Death has been at every big moment of her life, always at the edge. Tonight she won't let him stay there. She drags him onto the dance floor, and he is terrible at it: he steps on her feet the whole song, and she doesn't care. Register: warm, romantic, gently comic, never horror.\nWHO IS WHO: Jessie, the bride in white, frame LEFT. Death, the hooded skeleton in the black robe, frame RIGHT.\nDIALOGUE: None. Nobody speaks.\nVOICE: Jessie only, never words: a delighted laugh when he steps on her foot.\nACTING TASK:Jessie - GOAL: get him into her life, properly, tonight. TACTIC: take both his hands and walk backwards, pulling, smiling at him until he gives in.\nDeath - GOAL: stay out of the way. OBSTACLE: she won't let go. TACTIC: lean back and resist politely, then give up and dance stiffly, watching his own feet, getting it wrong with great concentration.\nSHOT 1 (0-3s) - WIDE, 35mm, 63 degree, handheld at chest height from the edge of the crowd, only one soft out-of-focus shoulder at the very edge of frame, guests dancing with their backs mostly to camera. Everything visible in the first frame: the dance floor under the string lights, soft guests dancing, Death standing alone at the dark edge of the floor at frame RIGHT, half out of the light. Jessie, frame LEFT, in her dress, sees him and starts toward him.\nSHOT 2 (3-5.5s) - MEDIUM, 50mm, 47 degree, handheld at the edge of the floor, a new axis. Focus on their hands. Jessie takes both of his bony hands in hers and leans back, pulling. Death leans back the other way, resisting, then lets himself be pulled one stiff step into the light.\nSHOT 3 (5.5-7.5s) - CLOSE, 85mm, 29 degree, handheld at floor level among the feet, the wooden boards and string-light reflections in the soft foreground. Her white satin shoes and the hem of her dress; his heavy dark boot under the black robe lands squarely on top of her satin toes and presses down; her foot jerks and lifts.\nSHOT 4 (7.5-10s) - TWO-SHOT, MEDIUM CLOSE, 50mm, 47 degree, handheld from one side only with small drifts, never circling, string-light bokeh behind. Jessie stays frame LEFT and Death frame RIGHT for the whole shot. She winces, then bursts out laughing and keeps dancing with him, her hand on his shoulder. Death looks down at his feet, then at her, and keeps going stiffly. Hold.\nSOUND: <the murmur of a party>, <glasses clinking somewhere>, <shoes shuffling on wooden boards>, <a soft thud of his boot>, <her surprised laugh>, <velvet and tulle brushing>. No music, no score, no subtitles, no on-screen text.\nSTRICTLY EXCLUDE: no guest looking at Death or at camera; no sharp background faces; no words; no kiss; no scythe or staff; no readable signs; no repeated camera angle; no crossing the axis; no duplicated characters; no frozen opening frame.",
+      "inputs": "4 reference images: a character sheet of Death, a sheet of the bride, the night garden venue, a lighting reference",
+      "settings": "happy_wan_prime, 10 s, 720p, 21:9",
+      "result": "$1.40, 264 s on varg. All four shots as written; she stays frame left and he frame right. 24.9% repeated frames.",
+      "image": "https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_364fb8f8f24f.jpg",
+      "video": "https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_cd13dbada4cb.mp4",
+      "guide": "https://varg.ai/how-to/direct-ai-actors-with-reference-images",
+      "posts": [
+        {
+          "author": "PJaccetturo",
+          "url": "https://x.com/PJaccetturo/status/2129977577762894143",
+          "note": "44k views, 608 bookmarks"
+        }
+      ]
+    },
+    {
+      "id": "one-reference-45s",
+      "title": "One character for 45 seconds from one image",
+      "q": "Can one reference image hold a character for 45 seconds?",
+      "prompt": "a lost girl runs through the forest. she hears wolves in the distance. she takes out a glowing jewel and says she will make sure she gets it back. extreme close up of jewel. then focus back to the girl's face as she notices the wolves. she puts the jewel back and runs. shots of her jumping over fallen tree. she arrives at a large castle. It looks empty. As she approaches the door, it opens by itself. The girl is frightened, but she tells herself, it's ok.\n\naction sequence. fantasy. night time.\n\nanimation. extreme close ups. alternative camera angles. Wide angle shots.",
+      "inputs": "1 reference image of the girl",
+      "settings": "happy_wan, 45 s (on varg, one image is the first frame; pin the reference-to-video route to use it as a reference)",
+      "result": "Not re-run by us.",
+      "image": null,
+      "video": null,
+      "guide": "https://varg.ai/how-to/use-happywan",
+      "posts": [
+        {
+          "author": "martinleblanc",
+          "url": "https://x.com/martinleblanc/status/2129923000984015019",
+          "note": "12k views, 113 bookmarks"
+        }
+      ]
+    },
+    {
+      "id": "same-prompt-six-models",
+      "title": "Same prompt, six video models",
+      "q": "Is HappyWan better than Seedance 2.5, Kling 4, Wan 3 or Veo 3.1?",
+      "prompt": "Night, a narrow rain-soaked alley lit by pink and teal neon. A woman in a black leather jacket and a man in a grey hoodie fight hand to hand. He throws a spinning kick; she ducks under it, drives an elbow into his ribs and a palm strike to his chest. He flies back into a stack of wooden crates that burst apart, splinters and rain spraying through the light. She resets her stance, breathing hard. Handheld camera circles tight around them, one brief slow-motion beat on the crate impact, then full speed. Cinematic, gritty, wet reflections on the pavement. Sound: heavy rain, sharp hits, grunts, wood cracking, a distant siren.",
+      "inputs": "",
+      "settings": "10 s (Veo 3.1: 8 s), 720p, 16:9",
+      "result": "HappyWan $1.00 / 390 s · Prime $1.40 / 119 s · Wan 3 $1.00 / 182 s · Seedance 2.5 $2.33 / 408 s · Kling 4 $1.57 / 990 s · Veo 3.1 (8 s) $3.20 / 81 s.",
+      "image": "https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_fe5e9bd3a44c.jpg",
+      "video": "https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_bb9039fc3f64.mp4",
+      "guide": "https://varg.ai/how-to/best-ai-video-generators",
+      "posts": [
+        {
+          "author": "alien_insurance",
+          "url": "https://x.com/alien_insurance/status/2130029424154116363",
+          "note": "the prompt"
+        },
+        {
+          "author": "omidaziz",
+          "url": "https://x.com/omidaziz/status/2130013025180733886",
+          "note": "HappyWan vs Seedance 2.5"
+        }
+      ]
+    },
+    {
+      "id": "three-references-one-line",
+      "title": "Three references and one spoken line",
+      "q": "How do I put a person, a product and a place into one HappyWan scene?",
+      "prompt": "The woman in Image 1 stands under the red paper lantern of the ramen stall in Image 3 on a rainy night. She unscrews the orange cap of the thermos in Image 2, pours steaming tea into the cap and says with a grin: \"Warm enough?\" Rain patters on the awning, distant traffic. Slow push-in, 35mm, cinematic.",
+      "inputs": "3 reference images: the woman, the thermos printed EMBER, the ramen stall",
+      "settings": "happy_wan_prime, 8 s, 720p, 16:9",
+      "result": "$1.12, 143 s on varg. Face, label and stall kept for all 8 seconds; she says the line. No repeated frames.",
+      "image": "https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_b02f0a89896c.jpg",
+      "video": "https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_b596899cd738.mp4",
+      "guide": "https://varg.ai/how-to/direct-ai-actors-with-reference-images",
+      "posts": []
+    },
+    {
+      "id": "edit-a-video",
+      "title": "Edit a video: turn it into claymation",
+      "q": "Can HappyWan edit a video I already have?",
+      "prompt": "Turn Video 1 into stop-motion claymation: plasticine skin and hair with visible fingerprints, a felt yellow raincoat, a painted cardboard backdrop, slightly choppy 12 fps motion. Keep her pose, her words and the timing.",
+      "inputs": "one 5-second video",
+      "settings": "happy_wan, edit, 720p",
+      "result": "$1.02 (5 s of output plus 5 s of source), 363 s on varg. Pose, timing and speech kept.",
+      "image": "https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_c7a0137fb060.jpg",
+      "video": "https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_cf7135556a42.mp4",
+      "guide": "https://varg.ai/how-to/use-happywan",
+      "posts": [
+        {
+          "author": "alibaba_cloud",
+          "url": "https://x.com/alibaba_cloud/status/2129975796445970693",
+          "note": "\"precision editing\" in the launch post"
+        }
+      ]
+    },
+    {
+      "id": "timecoded-beat-sheet",
+      "title": "A 30-second comedy as a timecoded beat sheet",
+      "q": "How do I write a timecoded HappyWan prompt?",
+      "prompt": "A 30-second photoreal comedy short told in one continuous story, shot like a premium feature film: natural, neutral cool fluorescent color (no yellow, orange or sodium cast), heavy rain at 3 a.m. Location: the 24-hour laundromat from Image 11 and its glass entrance door with the small brass bell from Image 12. Every character must match its reference exactly: the astronaut in the white EVA suit with the gold mirrored visor (Images 1-2), the white yeti (Image 3), the mummy (Image 4), the vampire count with the red-lined black cape (Images 5-6), the bedsheet ghost (Image 7), the swamp creature (Image 8), the werewolf in the red flannel shirt (Image 9), the purple octopus in the yellow raincoat (Image 10).\n0-4 s: Static wide. The astronaut sits alone on a plastic chair watching one dryer spin. Rain streams down the big window. A fluorescent tube flickers once.\n4-8 s: Reverse angle on the door: the bell jingles, the yeti ducks in carrying an overflowing laundry basket and shakes the rain off his fur; drops spray across the astronaut's visor. Behind him the mummy and the vampire come in under black umbrellas.\n8-14 s: Four quick shots: the mummy unwinds a long strip of his own bandage straight into a washer; the octopus loads three machines at once, one tentacle per door; the ghost climbs into a dryer and tumbles peacefully; the werewolf carefully folds tiny socks.\n14-19 s: Slow dolly through the busy room, everyone doing laundry side by side; the swamp creature drips on the bench next to the astronaut. In the background the vampire drops his red cape into the astronaut's open washer without noticing.\n19-25 s: Close: the astronaut's washer beeps. He opens the door and pulls out his spare spacesuit: it is completely bright pink. He holds it up. One by one every creature turns to look.\n25-30 s: The vampire beside him looks at the pink suit, then at his own empty hanger, and says deadpan in a deep Transylvanian accent: \"Separate your colors.\" The astronaut slowly turns his gold visor toward the camera; the whole room is reflected in it.\nReal fur, wet cloth, believable physics, handheld in close shots, locked-off in wides. Native sound: rain, washer rumble, dryer hum, door bell jingle, fur shake, the washer beep, the one line of dialogue with exact lip-sync, a beat of silence. No music, no subtitles, no text.",
+      "inputs": "12 reference images (the characters, the laundromat, the door)",
+      "settings": "happy_wan_prime, 30 s, 1080p",
+      "result": "Not re-run by us. varg takes prompts up to 25,000 characters on HappyWan.",
+      "image": null,
+      "video": null,
+      "guide": "https://varg.ai/how-to/make-a-45-second-ai-video",
+      "posts": [
+        {
+          "author": "blyth_ai",
+          "url": "https://x.com/blyth_ai/status/2130077529754960125",
+          "note": "demo prompt"
+        },
+        {
+          "author": "sarpstar",
+          "url": "https://x.com/sarpstar/status/2130039577456857355",
+          "note": "\"scenes, actions and dialogue to the second\""
+        }
+      ]
+    }
+  ]
+}
